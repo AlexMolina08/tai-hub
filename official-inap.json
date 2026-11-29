@@ -2886,7 +2886,7 @@
       ]
     }
   ],
-  "inapCheckedAt": "2026-11-28T20:53:39+00:00",
+  "inapCheckedAt": "2026-11-29T08:41:47+00:00",
   "boe": [
     {
       "id": "BOE-A-2026-24839",
@@ -2896,7 +2896,7 @@
       "kind": "call"
     }
   ],
-  "boeThrough": "2026-11-28",
+  "boeThrough": "2026-11-29",
   "sequence": 4,
   "changes": [
     {
