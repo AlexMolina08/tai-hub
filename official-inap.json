@@ -652,11 +652,15 @@
             {
               "label": "Listado de aspirantes que no cumplen los requisitos",
               "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-11/2_1-ANEXOEXCLUIDOSPROVTAI-P_5KY8R9JCKX_154AB89SD658.pdf"
+            },
+            {
+              "label": "Resolución de la Comisión Permanente de Selección",
+              "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-12/3%20-%20RESOLUCI%C3%93N%20CPS%20%28PLAZO%20AUDIENCIA%20TAI-P%29_FIRMADA.pdf"
             }
           ]
         }
       ],
-      "fingerprint": "db878d4bb3f3a3370eb910c6c17daca479f350736dc6532e2f116230e2b5541b"
+      "fingerprint": "9edd2e084bcaf5351f5a3b76539c18783ac0007ff36152bbcc51b6e19b77f513"
     },
     {
       "year": 2024,
@@ -2886,7 +2890,7 @@
       ]
     }
   ],
-  "inapCheckedAt": "2026-12-10T04:06:51+00:00",
+  "inapCheckedAt": "2026-12-11T00:02:43+00:00",
   "boe": [
     {
       "id": "BOE-A-2026-24839",
@@ -2896,9 +2900,16 @@
       "kind": "call"
     }
   ],
-  "boeThrough": "2026-12-10",
-  "sequence": 8,
+  "boeThrough": "2026-12-11",
+  "sequence": 9,
   "changes": [
+    {
+      "label": "Ficha INAP actualizada · 2025 · Promoción interna",
+      "url": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-promocion-interna-convocatoria-2025",
+      "detail": "Resolución de la Comisión Permanente de Selección",
+      "id": 9,
+      "at": "2026-12-11T00:02:43+00:00"
+    },
     {
       "label": "Ficha retirada del índice INAP · 2026 · Ingreso libre",
       "url": "https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado",
