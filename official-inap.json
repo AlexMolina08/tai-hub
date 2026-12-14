@@ -24,11 +24,15 @@
             {
               "label": "Guía para la inscripción",
               "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-11/Guia_Inscripcion_CPS.pdf"
+            },
+            {
+              "label": "Nota informativa de la Comisión Permanente de Selección",
+              "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-12/NOTAINFORMATIVAINCAPACIDADPERMANENTE_WX5U8972T7_154AB89SD658.pdf"
             }
           ]
         }
       ],
-      "fingerprint": "7e54d66e17c3d45960ff9f4c23862b67345ac682fa4e9b1d4fff273225335f7c"
+      "fingerprint": "50852c40b04c6be17de88d8a763d3d50298fd95ea0bb63cb8673d8f7bbb24de1"
     },
     {
       "year": 2026,
@@ -53,11 +57,15 @@
             {
               "label": "Guía para la inscripción",
               "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-11/Guia_Inscripcion_CPS.pdf"
+            },
+            {
+              "label": "Nota informativa de la Comisión Permanente de Selección",
+              "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-12/NOTAINFORMATIVAINCAPACIDADPERMANENTE_WX5U8972T7_154AB89SD658.pdf"
             }
           ]
         }
       ],
-      "fingerprint": "7e54d66e17c3d45960ff9f4c23862b67345ac682fa4e9b1d4fff273225335f7c"
+      "fingerprint": "50852c40b04c6be17de88d8a763d3d50298fd95ea0bb63cb8673d8f7bbb24de1"
     },
     {
       "year": 2025,
@@ -2890,7 +2898,7 @@
       ]
     }
   ],
-  "inapCheckedAt": "2026-12-13T22:48:48+00:00",
+  "inapCheckedAt": "2026-12-14T15:36:09+00:00",
   "boe": [
     {
       "id": "BOE-A-2026-24839",
@@ -2900,9 +2908,23 @@
       "kind": "call"
     }
   ],
-  "boeThrough": "2026-12-13",
-  "sequence": 9,
+  "boeThrough": "2026-12-14",
+  "sequence": 11,
   "changes": [
+    {
+      "label": "Ficha INAP actualizada · 2026 · Promoción interna",
+      "url": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-promocion-interna-convocatoria-2026",
+      "detail": "Nota informativa de la Comisión Permanente de Selección",
+      "id": 11,
+      "at": "2026-12-14T15:36:09+00:00"
+    },
+    {
+      "label": "Ficha INAP actualizada · 2026 · Ingreso libre",
+      "url": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-ingreso-libre-convocatoria-2026",
+      "detail": "Nota informativa de la Comisión Permanente de Selección",
+      "id": 10,
+      "at": "2026-12-14T15:36:09+00:00"
+    },
     {
       "label": "Ficha INAP actualizada · 2025 · Promoción interna",
       "url": "https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado-promocion-interna-convocatoria-2025",
